@@ -6,6 +6,11 @@ name: xhs-query
 description: "小红shu检索查询数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.4
+display_name: "小红shu检索查询数据｜检索·查询参数·排序条件·结果字段"
+display_name_en: "Xiaohongshu Query"
+description_zh: "小红shu检索查询数据只读技能：search-cli.js 按 --keyword（1–50 字）检索笔记，可组合 --type（全部/视频/图文）、--sort（综合/最新/最多点赞/最多评论/最多收藏）、--time（全部/一天内/一周内/半年内）与 --limit；detail-cli.js 取单篇笔记正文、图片与互动；comment-cli.js 按链接与时间范围拉评论；post-cli.js 拉博主作品，或 --limit 0 只取粉丝、获赞、收藏与互动资料。返回统一 JSON 信封，含 id、title、desc、publish_time、liked_count、collected_count、comment_count、shared_count 及 user.user_id。需配置 GUAIKEI_API_TOKEN，不登录账号、不发布不互动。按量单次最多 10000 条；包月搜索 ≤40、作品 ≤30、评论 ≤20，超限返回 PLAN_LIMIT，详情无此限制。触发词：小红shu检索查询、关键词检索、xhs query、rednote search query。"
+description_en: "Read-only XHS (Xiaohongshu) public data query skill. search-cli.js searches notes by --keyword (1-50 chars) with combinable --type (all/video/image-text), --sort (relevance/latest/most liked/most commented/most collected), --time (all/1 day/1 week/6 months) and --limit; detail-cli.js fetches one note body, images and interactions; comment-cli.js pulls comments by note URL and time window; post-cli.js lists a creator's posts, or with --limit 0 returns only profile data (fans, liked, collected, interactions). Returns a unified JSON envelope with id, title, desc, publish_time, liked_count, collected_count, comment_count, shared_count and user.user_id, user.nickname, user.red_id. Requires GUAIKEI_API_TOKEN; no account login, posting or interaction. Pay-as-you-go cap 10000 rows per call; monthly plan caps: search max 40, posts max 30, comments max 20 (PLAN_LIMIT when exceeded); details uncapped. Triggers: xhs query, rednote search query, XHS note search, keyword sorting, result fields."
+author: "新郑市怪奇信息技术工作室"
 homepage: https://www.guaikei.com
 metadata:
   openclaw:
